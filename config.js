@@ -43,9 +43,9 @@ window.ROE = {
 
   // Small facts under the title. The number of sections is added automatically.
   stats: [
-    { value: "12h", label: "attack cooldown" },
-    { value: "4", label: "max attackers" },
-    { value: "24h", label: "report window" },
+    { value: "24h", label: "Attack Cooldown" },
+    { value: "4", label: "Max Attackers" },
+    { value: "24h", label: "Report Window" },
   ],
 
   // ----- Bottom of the page -----
@@ -66,13 +66,13 @@ window.ROE = {
       subsections: [
         {
           title: "Deathmatching Attacks",
-          badge: "12-hour cooldown",
+          badge: "24-hour cooldown",
           content: [
             "Faction attacks committed strictly by shooting a firearm, whether in the air, on the set turf or towards a person.",
             {
               rules: [
                 "If there are **4 or more** users on a set faction's turf, you may commit a deathmatching attack.",
-                "There is a **12-hour cooldown** between deathmatching attacks.",
+                "There is a **24-hour cooldown** between deathmatching attacks.",
                 "**Tier 2 factions or higher** may commit 2 deathmatching attacks per day.",
               ],
             },
@@ -111,7 +111,7 @@ window.ROE = {
         },
         {
           title: "Mutual Combat",
-          badge: "5+ per faction",
+          badge: "6+ per faction",
           content: [
             "When two crowded factions (**5 or more** from each) end up in the same area in an interaction that creates a hostile environment and could lead to a shootout. This counts as a faction attack for whichever faction engages first.",
             {
@@ -197,7 +197,7 @@ window.ROE = {
                 text: "Your character's brother is killed. You witness the murder, or gather IC clues over time, talk to others, uncover information, and build a revenge storyline with escalating RP and faction development.",
               },
             },
-            "You may bring a maximum of **8 people per faction** to a brawl (including allies).",
+            "You may bring a maximum of **12 people per faction** to a brawl (including allies).",
             "At public gatherings advertised in the server (parties, get-togethers), factions may not shoot, beef or cause drama. Take it somewhere else.",
             "Multiple members being banned for malicious activity, third-party modifications or any offense can be judged as poor representation of faction roleplay. The final judgement is always up to Faction Management.",
             "Anything IFM considers a poor representation of faction roleplay could lead to a punishment.",
@@ -215,9 +215,9 @@ window.ROE = {
             "**Player Kills (PKs)** are only for users **level 7 and under** who haven't provoked or disrespected the faction that killed them. If a faction attacks a member under level 7 who provoked or disrespected them, that member is Character Killed.",
             "A PK means being able to keep roleplaying after reaching the death script. PKs promote roleplay and protect players who are new and under level 7. A player who PKs isn't removed from the storyline; their character roleplays surviving the gunshot wounds. If a user under level 7 provokes or commits a faction attack, they lose the ability to PK and are forced into a Character Kill.",
             "NPC stores on a faction's turf (clothing stores, barbershops, gas stations, etc.) are **not** greenzones under ROE. Attacks can happen inside or outside them. Player-owned businesses (like Harlow's Chicken) are still greenzones; this only applies to NPC stores. Show basic courtesy to people actually changing clothes; don't shoot everyone in a clothing store. Faction Management has the final say on this rule.",
-            "If you use extra bullets for your firearm, you're limited to **1 reload per player** during a shootout or any engagement, no matter how many bullets are reloaded.",
+            "If you use extra bullets for your firearm, you're limited to **1 extra clip of however much that gun holds per player** during a shootout or any engagement, no matter how many bullets are reloaded.",
             "You may shoot if you're in **imminent danger** (gun pulled, vehicle ramming, being aimed at). This won't count as an attack for either side, at discretion.",
-            "Firing a weapon anywhere in the server automatically puts you on a universal **Player Cooldown**: you must wait **12 hours** before taking part in another shootout, unless you're on defense.",
+            "Firing a weapon anywhere in the server automatically puts you on a universal **Player Cooldown**: you must wait **6 hours** before taking part in another shootout, unless you're on defense.",
           ],
         },
       ],
@@ -231,7 +231,8 @@ window.ROE = {
               rules: [
                 "**Factions:** level 7 or higher.",
                 "**Illegal Civilians:** level 10 or higher.",
-                "**Civilians:** level 21 or higher.",
+                "**Civilians:** level 12 or higher.",
+                "**Juvenile:** level 7 or higher.",
               ],
             },
           ],
