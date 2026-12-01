@@ -28,17 +28,17 @@
 window.ROE = {
   // ----- Background -----
   // The banner, blurred so you can't really tell what it is. Leave "" for plain black.
-  backgroundImage: "banner.jpg",
+  backgroundImage: "banner.png",
   backgroundVideo: "",      // or put an .mp4 here (next to index.html) to use a video instead
   backgroundBlur: 22,       // how blurry: 0 = sharp, 20 = soft, 40 = very blurry
   backgroundDarkness: 0.6,  // how dark: 0 = full brightness, 0.6 = dim, 0.9 = almost black
   snow: true,               // slow falling snow: true or false
 
   // ----- Top of the page -----
-  pageTitle: "Chicago Roleplay | Faction Rules of Engagement",
-  kicker: "CHICAGO ROLEPLAY · FACTIONS",
+  pageTitle: "Chi-Town Roleplay | Faction Rules of Engagement",
+  kicker: "FACTIONS",
   title: "Rules of Engagement",
-  tagline: "New Generation · Season 1",
+  tagline: "Chi-Town Roleplay ",
   subtitle: "Every faction member is expected to know these rules. \"I didn't know\" won't be accepted.",
 
   // Small facts under the title. The number of sections is added automatically.
@@ -49,9 +49,9 @@ window.ROE = {
   ],
 
   // ----- Bottom of the page -----
-  footerNote: "Chicago Roleplay · Faction Management has final say on anything not covered here.",
+  footerNote: "Chi-Town Roleplay · Faction Management has final say on anything not covered here.",
   footerLinks: [
-    { label: "Server Guidelines", url: "https://pxckdev.github.io/chicago-server-guidelines/" },
+    { label: "Server Guidelines", url: "https://pxckdev.github.io/chi-town-server-guidelines/" },
   ],
 
   // ----- The rules -----
